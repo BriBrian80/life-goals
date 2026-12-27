@@ -1,4 +1,4 @@
-const CACHE = 'daily-compass-v1';
+const CACHE = 'daily-compass-v2';
 const PRECACHE = [
   './',
   './index.html',
